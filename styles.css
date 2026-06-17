@@ -1,0 +1,20 @@
+#a {
+    background-color: red;
+}
+#b {
+    background-color: green;
+}
+#c {
+    background-color: blue;
+}
+
+body {
+    background-color: #6b9799;
+    font-family: Arial;
+    color: rgb(12, 8, 37);
+}
+
+hr {
+    border: 1px solid rgb(12, 8, 37);
+    margin: 0 -10px;
+}
